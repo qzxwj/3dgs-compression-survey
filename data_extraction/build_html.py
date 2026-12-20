@@ -4,7 +4,7 @@ import bibtexparser
 from jinja2 import Environment, FileSystemLoader
 import re
 import json
-from decimal import Decimal
+from decimal import Decimal, ROUND_HALF_UP
 from PIL import Image
 import numpy as np
 import itertools
@@ -48,6 +48,7 @@ colors = [
     "#ff00ff",
     "#1b9e77",
     "#800080",
+    "#cf1545",
 ]
 colors_d = [
     "#164f79",
@@ -88,6 +89,8 @@ def get_shortnames(methods_files=["methods_compression.bib"]):
                     # print(f"Shortname not found for {entry['ID']}, using ID instead")
     if "methods_compression.bib" in methods_files:
         shortnames["3DGS"] = "3DGS-30K"
+        # Geometry-GS has aggregate results but no associated paper yet.
+        shortnames["geometrygs"] = "Geometry-GS"
     return shortnames
 
 
@@ -187,6 +190,13 @@ def combine_tables_to_html():
         df["PSNR"] = df["PSNR"].apply(lambda x: Decimal(x) if x != "" else None)
         df["SSIM"] = df["SSIM"].apply(lambda x: Decimal(x) if x != "" else None)
         df["LPIPS"] = df["LPIPS"].apply(lambda x: Decimal(x) if x != "" else None)
+
+        # Match the CSV import precision for rankings while preserving raw plot values.
+        for metric in ("SSIM", "LPIPS"):
+            df[metric] = df[metric].apply(
+                lambda v: v.quantize(Decimal("0.001"), rounding=ROUND_HALF_UP)
+                if pd.notna(v) and v.as_tuple().exponent < -3 else v
+            )
 
         # round psnr to max 2 decimal places
         df["PSNR"] = df["PSNR"].apply(lambda x: round(x, 2) if x is not None else None)
@@ -866,7 +876,9 @@ def get_plot_data(ranks):
         # change Size [Bytes] to Size [MB] and round
         if "Size [Bytes]" in df.columns:
             df["Size [MB]"] = df["Size [Bytes]"] / 1000 / 1000
-            df["Size [MB]"] = df["Size [MB]"].apply(lambda x: round(x, 1))
+            df["Size [MB]"] = df["Size [MB]"].where(
+                df["Method"] == "geometrygs", df["Size [MB]"].apply(lambda x: round(x, 1))
+            )
             df.drop(columns=["Size [Bytes]"], inplace=True)
 
         dfs[file.split(".")[0]] = df
