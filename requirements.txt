@@ -1,8 +1,8 @@
 beautifulsoup4
-bibtexparser
+bibtexparser==1.4.4
 Jinja2
 numpy
-pandas
+pandas==2.2.3
 PyYAML
 requests
 TexSoup
