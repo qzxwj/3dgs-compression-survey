@@ -89,8 +89,8 @@ def get_shortnames(methods_files=["methods_compression.bib"]):
                     # print(f"Shortname not found for {entry['ID']}, using ID instead")
     if "methods_compression.bib" in methods_files:
         shortnames["3DGS"] = "3DGS-30K"
-        # Geometry-GS has aggregate results but no associated paper yet.
-        shortnames["geometrygs"] = "Geometry-GS"
+        # HGA-GS has aggregate results but no associated paper yet.
+        shortnames["hgags"] = "HGA-GS"
     return shortnames
 
 
@@ -877,7 +877,7 @@ def get_plot_data(ranks):
         if "Size [Bytes]" in df.columns:
             df["Size [MB]"] = df["Size [Bytes]"] / 1000 / 1000
             df["Size [MB]"] = df["Size [MB]"].where(
-                df["Method"] == "geometrygs", df["Size [MB]"].apply(lambda x: round(x, 1))
+                df["Method"] == "hgags", df["Size [MB]"].apply(lambda x: round(x, 1))
             )
             df.drop(columns=["Size [Bytes]"], inplace=True)
 
