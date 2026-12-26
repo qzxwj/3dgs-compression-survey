@@ -10,7 +10,9 @@ cheng2024gaussianpro,Baseline,27.43,0.813,0.219,844072223,3403512.0,https://raw.
 fan2024lightgaussian,Baseline,27.28,0.805,0.243,42000000,,https://arxiv.org/src/2311.17245,
 fang2024minisplatting,Baseline,27.34,0.822,0.217,,490000.0,https://arxiv.org/pdf/2403.14166,
 fang2024minisplatting,-D,27.51,0.831,0.176,,4690000.0,https://arxiv.org/pdf/2403.14166,
+hgags,-small,27.69876099,0.80229232,0.26670868,2951557,304894,Author-provided,9 scenes | Unified V2 | float32 metrics incl. Inria LPIPS-VGG | Mean bitstream bytes
 hgags,-base,28.03897998,0.81535214,0.24072510,5249855,450328,Author-provided,9 scenes | Unified V2 | float32 metrics incl. Inria LPIPS-VGG | Mean bitstream bytes
+hgags,-large,28.14411935,0.81925134,0.23019131,7368073,566275,Author-provided,9 scenes | Unified V2 | float32 metrics incl. Inria LPIPS-VGG | Mean bitstream bytes
 girish2024eagles,-Small,26.94,0.80,0.25,47000000,1330000.0,https://arxiv.org/pdf/2312.04564,
 girish2024eagles,Baseline,27.23,0.81,0.24,54000000,,https://arxiv.org/pdf/2312.04564,
 hu2024gsplat,,26.64,0.788,0.270,6916294,360000.0,https://raw.githubusercontent.com/nerfstudio-project/gsplat/main/examples/benchmarks/compression/results,
