@@ -10,9 +10,9 @@ cheng2024gaussianpro,Baseline,29.79,0.913,0.222,640517407,2582735.0,https://raw.
 fan2024lightgaussian,,,,,,,,
 fang2024minisplatting,Baseline,29.98,0.908,0.253,,350000.0,https://arxiv.org/pdf/2403.14166,
 fang2024minisplatting,-D,29.88,0.906,0.211,,4630000.0,https://arxiv.org/pdf/2403.14166,
-hgags,-small,29.79940385,0.90525875,0.27606564,1637244,189342,Author-provided,2 scenes | Unified V2 | float32 metrics incl. Inria LPIPS-VGG | Mean bitstream bytes
-hgags,-base,30.03400820,0.90977458,0.26328561,2683954,264074,Author-provided,2 scenes | Unified V2 | float32 metrics incl. Inria LPIPS-VGG | Mean bitstream bytes
-hgags,-large,30.09,0.91140705,0.25704715,3623166,322323,,2 scenes | Unified V2 | float32 metrics incl. Inria LPIPS-VGG | Mean bitstream bytes
+geometrygs,-small,29.79940385,0.90525875,0.27606564,1637244,189342,Author-provided,2 scenes | Unified V2 | float32 metrics incl. Inria LPIPS-VGG | Mean bitstream bytes
+geometrygs,-base,30.03400820,0.90977458,0.26328561,2683954,264074,Author-provided,2 scenes | Unified V2 | float32 metrics incl. Inria LPIPS-VGG | Mean bitstream bytes
+geometrygs,-large,30.09,0.91140705,0.25704715,3623166,322323,,2 scenes | Unified V2 | float32 metrics incl. Inria LPIPS-VGG | Mean bitstream bytes
 girish2024eagles,-Small,29.92,0.90,0.25,33000000,1190000.0,https://arxiv.org/pdf/2312.04564,
 girish2024eagles,Baseline,29.86,0.91,0.25,52000000,,https://arxiv.org/pdf/2312.04564,
 kerbl3Dgaussians,Baseline,29.41,0.903,0.243,676000000,,https://raw.githubusercontent.com/w-m/3dgs-compression-survey/main/sources/results_kerbl20233dgs,
