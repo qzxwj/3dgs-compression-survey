@@ -185,7 +185,7 @@ input[type="checkbox"] {
 
 .method-name {
   display: flex;
-  min-width: 12em;
+  min-width: 13em;
   white-space: nowrap;
   text-align: left;
 }
