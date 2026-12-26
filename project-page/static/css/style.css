@@ -184,9 +184,10 @@ input[type="checkbox"] {
 }
 
 .method-name {
-  display: flex; 
-  white-space: normal; 
-  text-align: left; 
+  display: flex;
+  min-width: 12em;
+  white-space: nowrap;
+  text-align: left;
 }
 
 .tab-buttons {
