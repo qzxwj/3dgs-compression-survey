@@ -11,7 +11,7 @@ fan2024lightgaussian,Baseline,23.11,0.817,0.231,22000000,,https://arxiv.org/src/
 fang2024minisplatting,Baseline,23.18,0.835,0.202,,200000.0,https://arxiv.org/pdf/2403.14166,
 fang2024minisplatting,-D,23.23,0.853,0.140,,4280000.0,https://arxiv.org/pdf/2403.14166,
 hgags,-small,24.18627694,0.84346991,0.20836834,2455473,259050,Author-provided,2 scenes | Unified V2 | float32 metrics incl. Inria LPIPS-VGG | Mean bitstream bytes
-hgags,-base,24.40880846,0.85156413,0.19280751,3927614,349597,Author-provided,2 scenes | Unified V2 | float32 metrics incl. Inria LPIPS-VGG | Mean bitstream bytes
+hgags,-base,24.42,0.853,0.19280751,3927614,349597,Author-provided,2 scenes | Unified V2 | float32 metrics incl. Inria LPIPS-VGG | Mean bitstream bytes
 hgags,-large,24.44199577,0.85388933,0.18679948,5214642,414793,Author-provided,2 scenes | Unified V2 | float32 metrics incl. Inria LPIPS-VGG | Mean bitstream bytes
 girish2024eagles,-Small,23.1,0.82,0.22,19000000,650000.0,https://arxiv.org/pdf/2312.04564,
 girish2024eagles,Baseline,23.37,0.84,0.20,29000000,,https://arxiv.org/pdf/2312.04564,
